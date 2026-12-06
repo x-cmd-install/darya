@@ -45,12 +45,12 @@ Total: **6,095** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 1 | 0 | 0 | 0 | 0 | 7 |
-| 360d | 2025-12-10 | 6 | 4 | 12 | 1 | 1 | 208 |
-| last720d | 2024-12-15 | 6 | 4 | 12 | 1 | 1 | 250 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 6 | 4 | 12 | 1 | 1 | 0 |
+| last720d | 2024-12-16 | 6 | 4 | 12 | 1 | 1 | 250 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for darya lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:27:06Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:15:13Z._
